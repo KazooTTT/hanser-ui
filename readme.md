@@ -41,6 +41,8 @@
 
 5. [主题色增加文档](./theme/readme.md)
 
+6. [组件与主题展示页的运行和部署](./showcase/README.md)
+
 <!-- Badges -->
 
 [npm-version-src]: https://img.shields.io/npm/v/hanser-ui?style=flat&colorA=080f12&colorB=1fa669
