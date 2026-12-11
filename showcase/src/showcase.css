@@ -376,6 +376,7 @@ p.demo-value { margin-top: 8px; }
     .shell { width: calc(100% - 48px); }
     .layout { grid-template-columns: 148px minmax(0, 1fr); gap: 26px; }
     .sidebar { padding-right: 9px; }
+    .sidebar-theme { gap: 2px; padding-inline: 4px; }
     .theme-options { gap: 8px; }
 }
 @media (max-width: 750px) {
