@@ -21,6 +21,6 @@ npm run preview --prefix showcase
 
 ## GitHub Pages
 
-在仓库的 **Settings → Pages → Build and deployment** 中，将 **Source** 设置为 **GitHub Actions**。推送到 `master` 时，工作流会构建并发布 `showcase/dist`。也可以从 `master` 手动运行 **Hanser UI showcase**。Pull request 会运行校验与构建。
+在仓库的 **Settings → Pages → Build and deployment** 中，将 **Source** 设置为 **GitHub Actions**。`github-pages` 环境允许 `showcase-pages` 分支部署。推送到该分支时，**Hanser UI showcase** 工作流会构建并发布 `showcase/dist`。Pull request 会运行校验与构建。
 
 同一个 `showcase/dist` 目录可上传到其他静态托管服务。
