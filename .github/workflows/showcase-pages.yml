@@ -2,7 +2,7 @@ name: Hanser UI showcase
 
 on:
   push:
-    branches: [master]
+    branches: [showcase-pages]
   pull_request:
   workflow_dispatch:
 
@@ -27,12 +27,12 @@ jobs:
       - run: npm ci --prefix showcase
       - run: npm run build --prefix showcase
       - uses: actions/upload-pages-artifact@v3
-        if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
+        if: github.ref == 'refs/heads/showcase-pages' && github.event_name != 'pull_request'
         with:
           path: showcase/dist
 
   deploy:
-    if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
+    if: github.ref == 'refs/heads/showcase-pages' && github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
     permissions:
