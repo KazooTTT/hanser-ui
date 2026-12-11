@@ -18,15 +18,14 @@
 
         <div id="top" class="shell layout">
             <aside class="sidebar">
+                <label class="sidebar-theme">
+                    <span class="sidebar-theme-label">主题 <span aria-hidden="true">·</span></span>
+                    <select :value="selectedTheme" @change="setTheme($event.target.value)">
+                        <option v-for="theme in themes" :key="theme.id" :value="theme.id">{{ theme.label }}</option>
+                    </select>
+                </label>
                 <nav aria-label="展示目录">
-                    <a class="sidebar-heading" href="#themes">主题</a>
-                    <a v-for="theme in themes" :key="theme.id" href="#themes"
-                          :class="{ 'current-theme': selectedTheme === theme.id }"
-                          @click="setTheme(theme.id)">
-                        <span class="nav-swatch" :data-theme="theme.id"></span>
-                        {{ theme.label }}
-                    </a>
-                    <a class="sidebar-heading component-links" href="#components">组件</a>
+                    <a class="sidebar-heading" href="#components">组件</a>
                     <a v-for="item in sections" :key="item.id" :href="'#' + item.id">{{ item.title }}</a>
                 </nav>
             </aside>

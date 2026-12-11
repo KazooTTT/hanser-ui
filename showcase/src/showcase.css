@@ -101,18 +101,40 @@ code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
     color: var(--gallery-text);
     margin-bottom: 3px;
 }
-.sidebar .component-links { margin-top: 18px; }
-.sidebar a:hover, .sidebar .current-theme {
+.sidebar a:hover {
     color: var(--gallery-link);
     background: var(--theme-surface-active-bg-color);
 }
-.sidebar .nav-swatch {
-    width: 10px;
-    height: 10px;
-    flex: none;
-    border-radius: 50%;
-    border: 1px solid var(--theme-surface-border-color);
-    background: var(--theme-accent-color);
+.sidebar-theme {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 6px;
+    min-height: 38px;
+    padding: 3px 8px;
+    margin-bottom: 14px;
+    border: 1px solid var(--gallery-border);
+    border-radius: 7px;
+    background: var(--gallery-surface);
+    font-size: 13px;
+}
+.sidebar-theme-label {
+    color: var(--gallery-muted);
+    font-weight: 600;
+}
+.sidebar-theme select {
+    width: 100%;
+    min-height: 30px;
+    padding: 0;
+    border: 0;
+    border-radius: 4px;
+    color: var(--gallery-text);
+    background: var(--gallery-surface);
+    cursor: pointer;
+}
+.sidebar-theme select:focus-visible {
+    outline: 2px solid var(--gallery-link);
+    outline-offset: 1px;
 }
 
 main { min-width: 0; padding-top: 36px; }
